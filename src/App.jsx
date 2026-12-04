@@ -62,7 +62,8 @@ const App = () => {
     const bench = [
       { id: 101, name: 'るい', x: 25, y: 112, isBench: true, color: BENCH_COLOR },
       { id: 102, name: 'たけはる', x: 50, y: 112, isBench: true, color: BENCH_COLOR },
-      { id: 103, name: '控え1', x: 75, y: 112, isBench: true, color: BENCH_COLOR },
+      { id: 103, name: 'どみにく', x: 75, y: 112, isBench: true, color: BENCH_COLOR },
+      { id: 104, name: '控え1', x: 75, y: 112, isBench: true, color: BENCH_COLOR },
     ];
     setAllPlayers([...starters, ...bench]);
   }, []);
