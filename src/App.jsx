@@ -60,10 +60,10 @@ const App = () => {
   useEffect(() => {
     const starters = formations['3-3-1'].map(p => ({ ...p, name: p.posName, isBench: false, color: TEAM_COLOR }));
     const bench = [
-      { id: 101, name: 'るい', x: 25, y: 112, isBench: true, color: BENCH_COLOR },
-      { id: 102, name: 'たけはる', x: 50, y: 112, isBench: true, color: BENCH_COLOR },
-      { id: 103, name: 'どみにく', x: 75, y: 112, isBench: true, color: BENCH_COLOR },
-      { id: 104, name: '控え1', x: 75, y: 112, isBench: true, color: BENCH_COLOR },
+      { id: 101, name: 'るい', x: 15, y: 112, isBench: true, color: BENCH_COLOR },
+      { id: 102, name: 'たけはる', x: 38, y: 112, isBench: true, color: BENCH_COLOR },
+      { id: 103, name: 'どみにく', x: 62, y: 112, isBench: true, color: BENCH_COLOR },
+      { id: 104, name: '控え1', x: 85, y: 112, isBench: true, color: BENCH_COLOR },
     ];
     setAllPlayers([...starters, ...bench]);
   }, []);
